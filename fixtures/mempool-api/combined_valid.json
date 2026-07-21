@@ -1,0 +1,48 @@
+{
+  "projected": [
+    {
+      "blockSize": 1543210,
+      "blockVSize": 997421,
+      "nTx": 3241,
+      "totalFees": 18420000,
+      "medianFee": 8.4,
+      "feeRange": [
+        1.01,
+        2.2,
+        4.75,
+        8.4,
+        13.25,
+        21.5,
+        48.0
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "id": "00000000000000000000000000000000000000000000000000000000000000a1",
+      "height": 906421,
+      "timestamp": 1753001200,
+      "tx_count": 3107,
+      "size": 1582400,
+      "weight": 3982000,
+      "previousblockhash": "00000000000000000000000000000000000000000000000000000000000000a0",
+      "extras": {
+        "totalFees": 17250000,
+        "medianFee": 7.8,
+        "feeRange": [
+          1.0,
+          2.0,
+          4.1,
+          7.8,
+          15.3,
+          35.0
+        ],
+        "pool": {
+          "id": 42,
+          "name": "Synthetic Pool",
+          "slug": "synthetic-pool"
+        }
+      }
+    }
+  ]
+}

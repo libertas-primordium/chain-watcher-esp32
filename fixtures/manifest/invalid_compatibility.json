@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "projectId": "chain-watcher",
+  "releaseVersion": "0.1.0-alpha.1",
+  "channel": "development",
+  "buildRevision": "unknown",
+  "partitionLayoutId": "prototype-4mb-v1",
+  "configSchemaCompatibility": {
+    "min": 2,
+    "max": 1
+  },
+  "profiles": [
+    {
+      "id": "esp32dev-headless",
+      "displayName": "Generic ESP32 Development Board (Headless)",
+      "chipFamily": "esp32",
+      "minimumFlashSize": 4194304,
+      "segments": [
+        {
+          "artifact": "chain-watcher.factory.bin",
+          "offset": 0,
+          "size": 1048576,
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ]
+    }
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "keyId": "synthetic-test-key-1",
+    "encoding": "base64"
+  }
+}

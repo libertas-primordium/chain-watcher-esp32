@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="Chain Watcher ESP32 prototype">
+<defs>
+<clipPath id="clip0"><rect x="6" y="32" width="151" height="180"/></clipPath>
+<clipPath id="clip1"><rect x="163" y="32" width="151" height="180"/></clipPath>
+</defs>
+<rect x="0" y="0" width="320" height="240" fill="#0a0e15"/>
+<rect x="0" y="0" width="320" height="26" fill="#0e151f"/>
+<text x="8" y="17" font-family="ui-monospace,monospace" font-size="13" fill="#ebf0f6">CHAIN WATCHER</text>
+<text x="234" y="17" font-family="ui-monospace,monospace" font-size="13" fill="#96a4b5">TIP 906421</text>
+<rect x="6" y="32" width="151" height="180" fill="#141c27"/>
+<rect x="6" y="32" width="151" height="180" fill="none" stroke="#efb934" stroke-width="2"/>
+<text x="14" y="50" font-family="ui-monospace,monospace" font-size="12" fill="#efb934" clip-path="url(#clip0)">PROJECTED</text>
+<text x="36" y="78" font-family="ui-monospace,monospace" font-size="25" fill="#ebf0f6" clip-path="url(#clip0)">906422</text>
+<rect x="18" y="92" width="127" height="60" fill="none" stroke="#3f4e60" stroke-width="1" clip-path="url(#clip0)"/>
+<rect x="19" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="29" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="39" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="49" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="59" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="69" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="79" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="89" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="99" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="109" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="119" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="129" y="93" width="9" height="6" fill="#ef8437" clip-path="url(#clip0)"/>
+<rect x="19" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="29" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="39" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="49" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="59" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="69" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="79" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="89" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="99" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="109" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="119" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="129" y="100" width="9" height="6" fill="#d5a53e" clip-path="url(#clip0)"/>
+<rect x="19" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="29" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="39" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="49" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="59" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="69" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="79" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="89" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="99" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="109" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="119" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="129" y="107" width="9" height="6" fill="#abb14d" clip-path="url(#clip0)"/>
+<rect x="19" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="29" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="39" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="49" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="59" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="69" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="79" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="89" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="99" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="109" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="119" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="129" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip0)"/>
+<rect x="19" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="29" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="39" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="49" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="59" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="69" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="79" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="89" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="99" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="109" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="119" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="129" y="121" width="9" height="6" fill="#4b997e" clip-path="url(#clip0)"/>
+<rect x="19" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="29" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="39" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="49" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="59" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="69" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="79" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="89" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="99" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="109" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="119" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="129" y="128" width="9" height="6" fill="#30858d" clip-path="url(#clip0)"/>
+<rect x="19" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="29" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="39" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="49" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="59" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="69" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="79" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="89" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="99" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="109" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="119" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="129" y="135" width="9" height="6" fill="#2a6f88" clip-path="url(#clip0)"/>
+<rect x="19" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="29" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="39" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="49" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="59" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="69" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="79" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="89" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="99" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="109" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="119" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<rect x="129" y="142" width="9" height="6" fill="#2b5979" clip-path="url(#clip0)"/>
+<text x="48" y="170" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip0)">99.7% FULL</text>
+<text x="58" y="185" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip0)">3241 TX</text>
+<text x="25" y="200" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip0)">8.4 sat/vB median</text>
+<rect x="163" y="32" width="151" height="180" fill="#141c27"/>
+<rect x="163" y="32" width="151" height="180" fill="none" stroke="#4fbf89" stroke-width="2"/>
+<text x="171" y="50" font-family="ui-monospace,monospace" font-size="12" fill="#4fbf89" clip-path="url(#clip1)">LATEST CONFIRMED</text>
+<text x="193" y="78" font-family="ui-monospace,monospace" font-size="25" fill="#ebf0f6" clip-path="url(#clip1)">906421</text>
+<rect x="175" y="92" width="127" height="60" fill="none" stroke="#3f4e60" stroke-width="1" clip-path="url(#clip1)"/>
+<rect x="176" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="93" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="100" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="107" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="114" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="121" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="128" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="135" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="176" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="186" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="196" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="206" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="216" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="226" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="236" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="246" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="256" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="266" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="276" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<rect x="286" y="142" width="9" height="6" fill="#77a963" clip-path="url(#clip1)"/>
+<text x="205" y="170" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip1)">99.5% FULL</text>
+<text x="215" y="185" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip1)">3107 TX</text>
+<text x="182" y="200" font-family="ui-monospace,monospace" font-size="11" fill="#ebf0f6" clip-path="url(#clip1)">7.8 sat/vB median</text>
+<rect x="0" y="218" width="320" height="22" fill="#0e151f"/>
+<text x="8" y="232" font-family="ui-monospace,monospace" font-size="11" fill="#96a4b5">WORK ONLINE | CHAIN ONLINE</text>
+</svg>

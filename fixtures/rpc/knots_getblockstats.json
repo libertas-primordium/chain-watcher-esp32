@@ -1,0 +1,21 @@
+{
+  "result": {
+    "avgfee": 5400,
+    "avgfeerate": 7,
+    "height": 906500,
+    "ins": 12000,
+    "maxfee": 250000,
+    "medianfee": 4200,
+    "minfee": 110,
+    "outs": 15000,
+    "subsidy": 312500000,
+    "swtotal_size": 925000,
+    "totalfee": 16000000,
+    "txs": 2500,
+    "total_size": 1450000,
+    "total_weight": 3960000
+  },
+  "error": null,
+  "id": "chain-watcher-3"
+}
+

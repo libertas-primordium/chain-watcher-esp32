@@ -1,0 +1,18 @@
+{
+  "result": {
+    "loaded": true,
+    "size": 18042,
+    "bytes": 12600000,
+    "usage": 45000000,
+    "total_fee": 0.3421,
+    "maxmempool": 300000000,
+    "mempoolminfee": 0.00001000,
+    "minrelaytxfee": 0.00001000,
+    "incrementalrelayfee": 0.00001000,
+    "unbroadcastcount": 0,
+    "fullrbf": true
+  },
+  "error": null,
+  "id": "chain-watcher-6"
+}
+

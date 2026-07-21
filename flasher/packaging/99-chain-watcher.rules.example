@@ -1,0 +1,8 @@
+# Chain Watcher example only — do not install without replacing both
+# placeholders with VID/PID values verified from the exact USB bridge.
+#
+# SUBSYSTEM=="tty", ATTRS{idVendor}=="<verified-vid>", ATTRS{idProduct}=="<verified-pid>", TAG+="uaccess"
+#
+# Prefer the distribution's normal serial-access group when suitable. Review
+# any rule before installing it as root. The flasher never installs this file.
+

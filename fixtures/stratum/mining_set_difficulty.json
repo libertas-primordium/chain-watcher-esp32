@@ -1,0 +1,8 @@
+{
+  "id": null,
+  "method": "mining.set_difficulty",
+  "params": [
+    8192
+  ]
+}
+

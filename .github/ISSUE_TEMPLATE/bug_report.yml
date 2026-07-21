@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a reproducible firmware, simulator, portal, or flasher defect
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private keys, private endpoints, serial numbers, raw flash dumps, or unredacted logs.
+  - type: input
+    id: version
+    attributes:
+      label: Exact version or revision
+      description: Firmware/flasher version and Git revision when available.
+      placeholder: 0.1.0-alpha.1 / abcdef123456
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Firmware
+        - Captive portal
+        - Host simulator
+        - Linux flasher
+        - Schema or fixture
+        - Documentation
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Configured source
+      options:
+        - Mempool-compatible API
+        - Bitcoin RPC scaffold
+        - Stratum scaffold
+        - Synthetic/demo
+        - Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware and Linux environment
+      description: ESP32 family, board/display markings, flash/PSRAM, flasher Linux distribution, and USB bridge where relevant.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Include the smallest deterministic sequence.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior and redacted logs
+      description: Remove SSIDs, endpoints, usernames, secrets, tokens, serial numbers, and local paths.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed credentials, private infrastructure, private keys, and identifying device data.
+          required: true
+

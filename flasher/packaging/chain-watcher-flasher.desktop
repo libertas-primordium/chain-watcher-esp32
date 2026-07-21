@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Chain Watcher Flasher
+Comment=Install and recover Chain Watcher ESP32 firmware
+Exec=chain-watcher-flasher
+Icon=chain-watcher-flasher
+Terminal=false
+Categories=System;
+Keywords=ESP32;Bitcoin;Firmware;Flasher;
+StartupNotify=true

@@ -1,0 +1,17 @@
+[
+  {
+    "id": "00000000000000000000000000000000000000000000000000000000000000f1",
+    "height": 906600,
+    "timestamp": 1753003000,
+    "tx_count": 10,
+    "size": 10000,
+    "weight": 30000,
+    "previousblockhash": "00000000000000000000000000000000000000000000000000000000000000f0",
+    "extras": {
+      "pool": {
+        "name": "Synthetic Pool Name Deliberately Longer Than The Fixed Rendering Boundary To Prove That Untrusted Attribution Text Is Rejected",
+        "slug": "synthetic-pool-slug-deliberately-longer-than-the-fixed-rendering-boundary"
+      }
+    }
+  }
+]

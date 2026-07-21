@@ -1,0 +1,10 @@
+{
+  "id": null,
+  "method": "client.reconnect",
+  "params": [
+    "pool.example",
+    3333,
+    30
+  ]
+}
+

@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Chain Watcher setup</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">CHAIN WATCHER</p>
+      <h1>Choose what the clock watches</h1>
+      <p>This device is a block clock. It never mines or submits shares.</p>
+    </header>
+
+    <section aria-labelledby="preset-title">
+      <h2 id="preset-title">Connection preset</h2>
+      <div class="cards" id="preset-cards">
+        <button class="card unavailable" type="button" data-preset="bitcoin_rpc" disabled>
+          <strong>Bitcoin Node</strong>
+          <span>Local RPC template · richer metrics</span>
+          <small>Planned — live RPC/GBT is not in this prototype</small>
+        </button>
+        <button class="card unavailable" type="button" data-preset="mining_pool" disabled>
+          <strong>Mining Pool</strong>
+          <span>Actual pool job · limited metrics</span>
+          <small>Planned — live Stratum is not in this prototype</small>
+        </button>
+        <button class="card selected" type="button" data-preset="mempool_api" aria-pressed="true">
+          <strong>Mempool API</strong>
+          <span>Projected block · confirmed summary</span>
+          <small>Live in the prototype</small>
+        </button>
+      </div>
+    </section>
+
+    <form id="setup-form" autocomplete="off">
+      <section>
+        <h2>Wi-Fi</h2>
+        <label>Network name
+          <input id="wifi-ssid" maxlength="32" required autocomplete="off">
+        </label>
+        <label>Password
+          <input id="wifi-password" type="password" maxlength="64" autocomplete="new-password">
+          <small>When editing, blank keeps the stored password. Secrets are never returned.</small>
+        </label>
+      </section>
+
+      <section>
+        <h2>Display preferences</h2>
+        <div class="grid">
+          <label>Rotation
+            <select id="display-rotation">
+              <option value="0">0°</option>
+              <option value="90">90°</option>
+              <option value="180">180°</option>
+              <option value="270">270°</option>
+            </select>
+          </label>
+          <label>Brightness
+            <input id="display-brightness" type="number" min="1" max="100" value="80">
+          </label>
+        </div>
+        <label>Theme
+          <select id="display-theme">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+            <option value="monochrome">Monochrome</option>
+          </select>
+        </label>
+        <label class="check">
+          <input id="reduced-animation" type="checkbox">
+          Reduce celebration animation.
+        </label>
+        <small>The headless development profile stores these settings but has no physical display.</small>
+      </section>
+
+      <section>
+        <h2>Mempool-compatible API</h2>
+        <label>Provider
+          <select id="provider">
+            <option value="self_hosted">Self-hosted or another compatible provider</option>
+            <option value="mempool_space">Public mempool.space (explicit opt-in)</option>
+          </select>
+        </label>
+        <label>Base URL
+          <input id="base-url" type="url" maxlength="192" placeholder="https://mempool.example/" required>
+          <small>Alpha HTTPS includes one reviewed USERTrust/Sectigo root. Other public or private CA chains fail closed; trusted-LAN HTTP remains available with acknowledgement.</small>
+        </label>
+        <label>Bitcoin network
+          <select id="network">
+            <option value="mainnet">Mainnet</option>
+            <option value="testnet">Testnet</option>
+            <option value="testnet4">Testnet4</option>
+            <option value="signet">Signet</option>
+          </select>
+        </label>
+        <div class="grid">
+          <label>Tip poll (seconds)
+            <input id="tip-poll" type="number" min="15" max="3600" value="15">
+          </label>
+          <label>Projection poll (seconds)
+            <input id="projection-poll" type="number" min="60" max="3600" value="60">
+          </label>
+        </div>
+        <label>Expected pool slug <span class="optional">(optional)</span>
+          <input id="pool-slug" maxlength="48" pattern="[a-z0-9][a-z0-9_.-]*"
+                 title="Lowercase letters, digits, dots, underscores, and hyphens only"
+                 placeholder="synthetic-pool">
+          <small>A match is third-party attribution, not authenticated proof.</small>
+        </label>
+        <label class="check hidden" id="lan-warning">
+          <input id="trusted-lan" type="checkbox">
+          I understand that plain HTTP is only appropriate on a trusted LAN.
+        </label>
+        <label class="check hidden" id="public-warning">
+          <input id="public-opt-in" type="checkbox">
+          I explicitly choose this public service and understand it receives my IP and request timing.
+        </label>
+      </section>
+
+      <details>
+        <summary>Advanced source composition</summary>
+        <p>The prototype keeps work, chain, and event responsibilities separate,
+          but only the implemented mempool combination can be activated.</p>
+        <label>Work source
+          <select id="work-source">
+            <option value="mempool_api">Mempool projection</option>
+            <option value="bitcoin_rpc" disabled>Bitcoin RPC (planned)</option>
+            <option value="stratum_v1" disabled>Stratum V1 (planned)</option>
+          </select>
+        </label>
+        <label>Chain source
+          <select id="chain-source">
+            <option value="mempool_api">Mempool API</option>
+            <option value="bitcoin_rpc" disabled>Bitcoin RPC (planned)</option>
+          </select>
+        </label>
+        <label>Event source
+          <select id="event-source">
+            <option value="none">None</option>
+            <option value="mempool_pool_attribution">API pool attribution</option>
+            <option value="stratum_v1" disabled>Stratum V1 (planned)</option>
+          </select>
+        </label>
+        <label>Celebration evidence threshold
+          <select id="celebration-threshold">
+            <option value="mempool_pool_attribution">Third-party API attribution</option>
+            <option value="pool_announcement">Pool announcement</option>
+            <option value="coinbase_fingerprint_match">Coinbase fingerprint</option>
+            <option value="exact_stratum_job_match">Exact Stratum job</option>
+            <option value="local_submit_accepted">Local submit accepted</option>
+          </select>
+        </label>
+      </details>
+
+      <div id="status" role="status" aria-live="polite"></div>
+      <div class="actions">
+        <button id="test-button" type="submit">Test configuration</button>
+        <button id="save-button" type="button" disabled>Save and restart</button>
+      </div>
+    </form>
+    <footer>No telemetry · no CDN · source meaning stays visible</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

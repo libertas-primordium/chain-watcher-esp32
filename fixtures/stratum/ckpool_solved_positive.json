@@ -1,0 +1,7 @@
+{
+  "id": null,
+  "method": "client.show_message",
+  "params": [
+    "BLOCK SOLVED worker=observer hash=00000000000000000000000000000000000000000000000000000000000000e1"
+  ]
+}

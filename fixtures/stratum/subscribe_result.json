@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "result": [
+    [
+      [
+        "mining.notify",
+        "synthetic-session"
+      ]
+    ],
+    "01020304",
+    4
+  ],
+  "error": null
+}
+

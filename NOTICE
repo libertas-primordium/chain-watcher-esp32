@@ -1,0 +1,14 @@
+Chain Watcher ESP32
+Copyright 2026 Chain Watcher ESP32 contributors
+
+This product includes software developed by the Chain Watcher ESP32
+contributors and is licensed under the Apache License, Version 2.0.
+
+Third-party dependencies retain their respective copyrights and licenses.
+The dependency inventory and license-checking policy are documented in
+docs/building.md and deny.toml. No production signing private key is included
+in this repository.
+
+The temporary security backport under flasher/vendor/wayland-scanner contains
+MIT-licensed wayland-scanner source, copyright 2015 Elinor Berger. Its license
+and exact provenance are included in that directory.
