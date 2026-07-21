@@ -1,0 +1,53 @@
+name: Hardware support request
+description: Supply evidence needed to add a real ESP32/display profile
+title: "[Hardware]: "
+labels:
+  - hardware
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pins will not be guessed. Remove serial numbers, QR codes, Wi-Fi details, and other private information from photos and logs.
+  - type: input
+    id: markings
+    attributes:
+      label: Exact product, PCB, and revision markings
+    validations:
+      required: true
+  - type: input
+    id: chip
+    attributes:
+      label: ESP32 family, detected chip revision, flash, and PSRAM
+    validations:
+      required: true
+  - type: textarea
+    id: display
+    attributes:
+      label: Display evidence
+      description: Controller, resolution, bus, color order/depth, pinout source, backlight polarity, reset, and safe bus frequency.
+    validations:
+      required: true
+  - type: textarea
+    id: controls
+    attributes:
+      label: Buttons, touch, USB, and bootloader behavior
+  - type: textarea
+    id: photos
+    attributes:
+      label: Redacted photos or documentation links
+      description: Link only material you have permission to share.
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation already performed
+      description: Exact build/flash/render/portal commands and firmware size, free heap, stack, and render measurements.
+  - type: checkboxes
+    id: evidence
+    attributes:
+      label: Evidence confirmation
+      options:
+        - label: I did not infer pins solely from a similar-looking board.
+          required: true
+        - label: I removed private details and have permission to share the evidence.
+          required: true
+

@@ -1,0 +1,20 @@
+[package]
+name = "chain-watcher-flasher"
+description = "Linux desktop flasher for Chain Watcher ESP32"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chain-watcher-flasher-backend = { version = "=0.1.0-alpha.1", path = "../flasher-backend" }
+chain-watcher-flasher-core = { version = "=0.1.0-alpha.1", path = "../flasher-core" }
+clap.workspace = true
+eframe.workspace = true
+image.workspace = true
+libc.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+md-5.workspace = true
+tempfile.workspace = true

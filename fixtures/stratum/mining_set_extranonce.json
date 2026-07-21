@@ -1,0 +1,9 @@
+{
+  "id": null,
+  "method": "mining.set_extranonce",
+  "params": [
+    "01020304",
+    4
+  ]
+}
+

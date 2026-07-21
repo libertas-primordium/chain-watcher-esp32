@@ -1,0 +1,13 @@
+Checks: >-
+  -*,
+  clang-analyzer-*,
+  bugprone-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-unchecked-optional-access,
+  performance-*,
+  -performance-enum-size,
+  portability-*,
+  modernize-use-override,
+  readability-avoid-const-params-in-decls
+WarningsAsErrors: '*'
+HeaderFilterRegex: 'firmware/(include|src|host|test)/.*'

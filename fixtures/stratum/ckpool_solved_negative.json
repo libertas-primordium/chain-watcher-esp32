@@ -1,0 +1,8 @@
+{
+  "id": null,
+  "method": "client.show_message",
+  "params": [
+    "New block template is available; reconnect is not required."
+  ]
+}
+

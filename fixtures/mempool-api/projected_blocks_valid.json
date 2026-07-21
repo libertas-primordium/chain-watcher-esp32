@@ -1,0 +1,32 @@
+[
+  {
+    "blockSize": 1543210,
+    "blockVSize": 997421,
+    "nTx": 3241,
+    "totalFees": 18420000,
+    "medianFee": 8.4,
+    "feeRange": [
+      1.01,
+      2.2,
+      4.75,
+      8.4,
+      13.25,
+      21.5,
+      48.0
+    ]
+  },
+  {
+    "blockSize": 1061000,
+    "blockVSize": 742000,
+    "nTx": 2100,
+    "totalFees": 9200000,
+    "medianFee": 3.2,
+    "feeRange": [
+      1.0,
+      1.5,
+      2.1,
+      3.2,
+      7.0
+    ]
+  }
+]

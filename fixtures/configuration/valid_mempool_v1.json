@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "deviceFriendlyName": "Chain Watcher",
+  "display": {
+    "rotation": 90,
+    "brightness": 80,
+    "theme": "dark",
+    "reducedAnimation": false
+  },
+  "wifi": {
+    "ssid": "example-network",
+    "password": "<redacted-secret>",
+    "networkMode": "dhcp"
+  },
+  "preset": "mempool_api",
+  "advanced": {
+    "workSource": "mempool_api",
+    "chainSource": "mempool_api",
+    "eventSource": "mempool_pool_attribution"
+  },
+  "mempoolApi": {
+    "baseUrl": "https://mempool.example/",
+    "network": "mainnet",
+    "transport": "rest",
+    "tipPollSeconds": 15,
+    "projectionPollSeconds": 60,
+    "expectedPoolSlug": "synthetic-pool",
+    "trustedLanHttpAcknowledged": false,
+    "publicServiceAcknowledged": false,
+    "publicProvider": false
+  },
+  "clockBootstrapUnixSeconds": 1784500000,
+  "celebrationEvidenceThreshold": "mempool_pool_attribution",
+  "diagnosticsLevel": "info"
+}

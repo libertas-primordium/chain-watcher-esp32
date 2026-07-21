@@ -1,0 +1,10 @@
+[
+  {
+    "blockSize": 1543210,
+    "blockVSize": 997917.5,
+    "nTx": 3241,
+    "totalFees": 18420000,
+    "medianFee": 8.4,
+    "feeRange": [1.01, 2.2, 4.75, 8.4, 12.6]
+  }
+]

@@ -1,0 +1,1 @@
+{"id":null,"method":"client.show_message","params":["This deliberately synthetic line is used to exercise configured line-length rejection. A test should repeat or pad this bounded text beyond the parser maximum rather than storing an unbounded real server message in the repository."]}

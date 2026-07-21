@@ -1,0 +1,47 @@
+[workspace]
+members = [
+    "crates/flasher-backend",
+    "crates/flasher-core",
+    "crates/flasher-gui",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0-alpha.1"
+edition = "2021"
+rust-version = "1.92"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+base64 = "=0.22.1"
+clap = { version = "=4.5.37", features = ["derive"] }
+ed25519-dalek = "=2.1.1"
+eframe = { version = "=0.35.0", default-features = false, features = ["default_fonts", "wgpu", "x11"] }
+espflash = { version = "=4.5.0", default-features = false, features = ["serialport"] }
+hex = "=0.4.3"
+image = { version = "=0.25.10", default-features = false }
+libc = "=0.2.186"
+md-5 = "=0.10.6"
+reqwest = { version = "=0.13.4", default-features = false, features = ["http2", "rustls"] }
+semver = "=1.0.26"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.140"
+serialport = { version = "=4.8.1", default-features = false }
+sha2 = "=0.10.8"
+tempfile = "=3.19.1"
+thiserror = "=2.0.19"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 2
+panic = "abort"
+strip = "symbols"
+
+# wayland-scanner 0.31.10 pins quick-xml below the fixes for
+# RUSTSEC-2026-0194/0195. The local crate is the exact released MIT source with
+# upstream commits d07c4f91's dependency bump and ec2d932's required API
+# rename backported. Remove this patch after the next compatible crates.io
+# release includes the fix.
+[patch.crates-io]
+wayland-scanner = { path = "vendor/wayland-scanner" }

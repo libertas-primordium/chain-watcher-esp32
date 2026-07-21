@@ -1,0 +1,15 @@
+{
+  "id": "esp32dev-headless",
+  "displayName": "Generic ESP32 development target (headless)",
+  "supportStatus": "development-only",
+  "chipFamily": "esp32",
+  "minimumFlashSize": 4194304,
+  "partitionLayoutId": "prototype-4mb-v1",
+  "developerImage": {
+    "format": "merged-bin",
+    "offset": 0,
+    "installMode": "factory-only"
+  },
+  "hardwareIdentityWarning": "USB metadata does not identify a display board; no display pins are defined."
+}
+
